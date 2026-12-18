@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Focus Lock – Privacy Policy</title>
+<meta name="description" content="Privacy policy for Focus Lock, an Android app blocker. Focus Lock collects no data and has no internet access.">
+<style>
+  :root {
+    --bg: #0D0E11; --card: #17191E; --line: #262A31;
+    --text: #F2F3F5; --soft: #C9CDD4; --muted: #9BA1AC; --accent: #B8F35B;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--soft);
+    font: 17px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  main { max-width: 680px; margin: 0 auto; padding: 56px 22px 80px; }
+  .brand { display: flex; align-items: center; gap: 10px; color: var(--text); font-weight: 600; }
+  .brand svg { width: 28px; height: 28px; }
+  h1 { color: var(--text); font-size: 2.1rem; line-height: 1.2; margin: 28px 0 6px; letter-spacing: -0.01em; }
+  .date { color: var(--muted); font-size: 0.95rem; margin: 0 0 32px; }
+  .summary {
+    background: var(--card); border: 1px solid var(--line); border-radius: 20px;
+    padding: 20px 22px; margin-bottom: 40px;
+  }
+  .summary p { margin: 0 0 10px; color: var(--text); font-weight: 600; }
+  .summary ul { margin: 0; padding-left: 20px; }
+  .summary li { margin: 4px 0; }
+  .summary li::marker { color: var(--accent); }
+  h2 { color: var(--text); font-size: 1.2rem; margin: 36px 0 8px; }
+  ul { padding-left: 22px; }
+  a { color: var(--accent); }
+  code { font-size: 0.92em; background: var(--card); padding: 1px 6px; border-radius: 6px; }
+  footer { margin-top: 48px; padding-top: 20px; border-top: 1px solid var(--line); color: var(--muted); font-size: 0.9rem; }
+</style>
+</head>
+<body>
+<main>
+  <div class="brand">
+    <svg viewBox="0 0 108 108" aria-hidden="true">
+      <rect width="108" height="108" rx="26" fill="#17191E"/>
+      <path d="M43,51 V43 A11,11 0 0 1 65,43 V51" fill="none" stroke="#B8F35B" stroke-width="6.5" stroke-linecap="round"/>
+      <path fill="#B8F35B" fill-rule="evenodd" d="M42,50 H66 A6,6 0 0 1 72,56 V71 A6,6 0 0 1 66,77 H42 A6,6 0 0 1 36,71 V56 A6,6 0 0 1 42,50 Z M54,57 A4,4 0 0 1 56,64.46 L57,70 L51,70 L52,64.46 A4,4 0 0 1 54,57 Z"/>
+    </svg>
+    Focus Lock
+  </div>
+
+  <h1>Privacy Policy</h1>
+  <p class="date">Effective December 18, 2026</p>
+
+  <div class="summary">
+    <p>The short version</p>
+    <ul>
+      <li>Focus Lock collects no personal data and sends nothing off your phone.</li>
+      <li>It has no internet access, no accounts, no ads, no analytics and no tracking.</li>
+      <li>Its accessibility service only notices <em>which app</em> is open. It never reads what's on your screen.</li>
+    </ul>
+  </div>
+
+  <p>Focus Lock is an Android app that blocks the apps you choose during the times you choose. This policy explains what information the app uses and why. It applies to the Focus Lock app for Android, package <code>io.github.michielu.focuslock</code>.</p>
+
+  <h2>Accessibility Service</h2>
+  <p>Focus Lock uses Android's Accessibility Service API. This is the only way an Android app can detect when another app is opened, which Focus Lock needs in order to block it. You turn the service on yourself, after the app explains what it's for, and you can turn it off at any time in your phone's Accessibility settings.</p>
+  <p>While it's on, the service receives a notice from Android each time the app in front changes. Focus Lock uses only the name of that app (its package name) to decide whether to show the block screen.</p>
+  <p>It does <strong>not</strong>:</p>
+  <ul>
+    <li>read text, messages, passwords, images or anything else displayed on your screen (the service is set up so it cannot access screen content);</li>
+    <li>record your keystrokes;</li>
+    <li>perform taps, gestures or other actions on your behalf;</li>
+    <li>keep a history of which apps you use.</li>
+  </ul>
+
+  <h2>Information stored on your phone</h2>
+  <p>To work, Focus Lock saves a small amount of information in its private storage on your phone:</p>
+  <ul>
+    <li>the modes you create: their names, schedules and the apps you chose to block;</li>
+    <li>your unlock settings (how long to wait and how long an unlock lasts);</li>
+    <li>short-lived unlock timers for blocked apps, which expire on their own.</li>
+  </ul>
+  <p>Other apps can't read this information. It's excluded from Android cloud backups and from transfers to a new phone, and it never leaves your device. Uninstalling Focus Lock, or clearing its storage in Android settings, deletes all of it.</p>
+
+  <h2>Installed apps</h2>
+  <p>When you choose apps to block, Focus Lock asks Android for the list of apps installed on your phone so it can show their names and icons. Focus Lock also looks up your phone's Settings, phone and default texting apps so it never blocks them. This list is used only on your phone, to show the picker and apply your blocks. It isn't saved apart from the apps you pick, and it isn't sent anywhere.</p>
+
+  <h2>No data collection or sharing</h2>
+  <p>Focus Lock does not request internet access, so it is technically unable to send information off your phone. It contains no advertising, analytics, crash-reporting or other third-party software that collects data. We don't collect, sell or share any personal or usage data with anyone.</p>
+
+  <h2>Permissions</h2>
+  <p>Focus Lock asks for no Android permissions beyond turning on its accessibility service, which you do yourself in Settings.</p>
+
+  <h2>Google Play</h2>
+  <p>If you download Focus Lock from Google Play, Google may collect information about the download and your device under <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>. Focus Lock has no access to that information.</p>
+
+  <h2>Children</h2>
+  <p>Focus Lock isn't directed at children under 13, and it collects no personal information from anyone, including children.</p>
+
+  <h2>Changes to this policy</h2>
+  <p>If Focus Lock's handling of information ever changes, this page will be updated with a new effective date before the change takes effect. A change that adds any data collection would also be announced in the app.</p>
+
+  <h2>Contact</h2>
+  <p>Questions about this policy or the app? Email <a href="mailto:mich.menning@gmail.com">mich.menning@gmail.com</a>.</p>
+
+  <footer>Focus Lock · Privacy Policy · Effective December 18, 2026</footer>
+</main>
+</body>
+</html>
