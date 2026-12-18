@@ -55,6 +55,7 @@
       <li>Focus Lock collects no personal data and sends nothing off your phone.</li>
       <li>It has no internet access, no accounts, no ads, no analytics and no tracking.</li>
       <li>Its accessibility service only notices <em>which app</em> is open. It never reads what's on your screen.</li>
+      <li>If you allow Usage access, it reads how long you used each app only to sort the app list, on your phone.</li>
     </ul>
   </div>
 
@@ -83,11 +84,20 @@
   <h2>Installed apps</h2>
   <p>When you choose apps to block, Focus Lock asks Android for the list of apps installed on your phone so it can show their names and icons. Focus Lock also looks up your phone's Settings, phone and default texting apps so it never blocks them. This list is used only on your phone, to show the picker and apply your blocks. It isn't saved apart from the apps you pick, and it isn't sent anywhere.</p>
 
+  <h2>App usage time (optional)</h2>
+  <p>When you choose apps to block, Focus Lock can list the apps you use most first. This is optional and only works if you turn on <strong>Usage access</strong> for Focus Lock in your phone's settings, after the app explains what it's for. You can turn it off at any time in the same place.</p>
+  <p>With access on, Focus Lock reads the usage history Android already keeps on your phone: how long each app was in use over the last 7 days. It uses those totals only to sort the list and to show each app's average daily use next to its name. Focus Lock doesn't save this information, doesn't build its own history, and never sends it anywhere.</p>
+
   <h2>No data collection or sharing</h2>
   <p>Focus Lock does not request internet access, so it is technically unable to send information off your phone. It contains no advertising, analytics, crash-reporting or other third-party software that collects data. We don't collect, sell or share any personal or usage data with anyone.</p>
 
   <h2>Permissions</h2>
-  <p>Focus Lock asks for no Android permissions beyond turning on its accessibility service, which you do yourself in Settings.</p>
+  <p>Focus Lock uses two kinds of special access, both of which you turn on yourself in your phone's settings and can turn off at any time:</p>
+  <ul>
+    <li><strong>Accessibility service</strong>, required, to detect which app is open (described above);</li>
+    <li><strong>Usage access</strong>, optional, to sort the app list by how much you use each app (described above).</li>
+  </ul>
+  <p>It requests no other Android permissions, including internet access.</p>
 
   <h2>Google Play</h2>
   <p>If you download Focus Lock from Google Play, Google may collect information about the download and your device under <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>. Focus Lock has no access to that information.</p>
